@@ -284,11 +284,11 @@ sessions:
     title: Contributed talks
 
     id: dynamical-systems-and-stability
-    title: Dynamical systems and stability 
-    organizers: 
+    title: Dynamical systems and stability
+    organizers:
       - Florian Rupp
       - Peter Giesl 
-      - Sigurður Freyr Hafstein 
+      - Sigurður Freyr Hafstein
 
   - id: formalisation-of-mathematics
     title: Formalisation of mathematics
@@ -328,9 +328,9 @@ sessions:
 
     id: issues-of-gender-and-diversity-in-mathematics-in-the-Nordic-countries
     title: Issues of gender and diversity in mathematics in the Nordic countries
-    organizers: 
+    organizers:
       - Anitha Thillaisundaram
-      - Arnbjörg Soffía Árnadóttir 
+      - Arnbjörg Soffía Árnadóttir
       - Bjarnheiður Kristinsdóttir
 
   - id: malliavin-calculus-and-gaussian-analysis
@@ -358,8 +358,9 @@ sessions:
   - id: mathematics-of-quantum-theory
     title: Mathematics of quantum theory
     organizers:
-      - Søren Fournais
+      - Albert Werner 
       - Jan Philip Solovej
+      - Søren Fournais
 
   - id: number-theory
     title: Number theory
