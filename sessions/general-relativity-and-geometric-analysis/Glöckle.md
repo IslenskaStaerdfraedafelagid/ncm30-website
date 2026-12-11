@@ -1,5 +1,5 @@
 ---
-layout: Glöckle
+layout: session_speaker
 full_name: Jonathan Glöckle
-title: 
+title:
 ---
