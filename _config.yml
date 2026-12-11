@@ -304,6 +304,9 @@ sessions:
       - Romain Gicquaud
       - Klaus Kröncke
       - Anna Sakovich
+    speakers:
+      - name: Speaker 1
+        slot: 1-13:30
 
   - id: geometric-aspects-of-analysis
     title: Geometric aspects of analysis
