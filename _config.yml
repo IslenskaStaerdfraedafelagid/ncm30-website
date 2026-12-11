@@ -283,7 +283,7 @@ sessions:
   - id: contributed-talks
     title: Contributed talks
 
-    id: dynamical-systems-and-stability
+  - id: dynamical-systems-and-stability
     title: Dynamical systems and stability
     organizers:
       - Florian Rupp
@@ -326,7 +326,7 @@ sessions:
       - Jani Lukkarinen
       - Sebastian Throm
 
-    id: issues-of-gender-and-diversity-in-mathematics-in-the-Nordic-countries
+  - id: issues-of-gender-and-diversity-in-mathematics-in-the-Nordic-countries
     title: Issues of gender and diversity in mathematics in the Nordic countries
     organizers:
       - Anitha Thillaisundaram
