@@ -1,7 +1,5 @@
 ---
 layout: session_speaker
 full_name: Josephine Evans
-title: -
+title: 
 ---
-
-Placehold abstract.

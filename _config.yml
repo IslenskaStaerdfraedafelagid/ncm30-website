@@ -348,10 +348,46 @@ sessions:
       - Jani Lukkarinen
       - Sebastian Throm
     speakers:
-    - name: Josephine Evans 
+    - name: Josephine Evans
       affiliation: University of Warwick
       slot: 
       link: evans
+    - name: Daniel Heydecker
+      affiliation: University of Oslo
+      slot: 
+      link: heydecker
+    - name: Marcel Hudiani
+      affiliation: Umeå University
+      slot: 
+      link: hudiani
+    - name: Laura Kanzler
+      affiliation: Sorbonne University
+      slot: 
+      link: kanzler
+    - name: Erik Martens
+      affiliation: Roskilde University & Lund University
+      slot: 
+      link: martens
+    - name: Angeliki Menegaki
+      affiliation: Imperial College London
+      slot: 
+      link: menegaki
+    - name: Alessia Nota
+      affiliation: Gran Sasso Science Institute l’Aquila
+      slot: 
+      link: nota
+    - name: Mason Porter
+      affiliation: Stockholm University & Nordita
+      slot: 
+      link: porter
+    - name: Aleksis Vuoksenmaa
+      affiliation: Sapienza University of Rome
+      slot: 
+      link: vuoksenmaa
+    - name: Bernt Wennberg
+      affiliation: Chalmers University of Technology
+      slot: 
+      link: wennberg
 
   - id: issues-of-gender-and-diversity-in-mathematics-in-the-Nordic-countries
     title: Issues of gender and diversity in mathematics in the Nordic countries
