@@ -1,5 +1,5 @@
 ---
-layout: session_speaker
+layout: Moller
 full_name: Niels Martin Møller
-title:
+title: 
 ---

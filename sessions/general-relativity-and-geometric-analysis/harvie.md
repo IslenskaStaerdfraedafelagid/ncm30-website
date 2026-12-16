@@ -1,5 +1,5 @@
 ---
-layout: session_speaker
+layout: Harvie
 full_name: Brian Harvie
-title:
+title: 
 ---

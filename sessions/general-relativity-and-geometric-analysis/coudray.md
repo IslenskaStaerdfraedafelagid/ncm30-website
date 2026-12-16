@@ -1,5 +1,5 @@
 ---
-layout: session_speaker
+layout: Coudray
 full_name: Armand Coudray
-title:
+title: 
 ---

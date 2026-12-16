@@ -1,5 +1,5 @@
 ---
-layout: session_speaker
+layout: Backdahl
 full_name: Thomas Bäckdahl
-title:
+title: 
 ---

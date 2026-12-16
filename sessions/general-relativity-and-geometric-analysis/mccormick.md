@@ -1,5 +1,5 @@
 ---
-layout: session_speaker
+layout: McCormick
 full_name: Steve McCormick
-title:
+title: 
 ---

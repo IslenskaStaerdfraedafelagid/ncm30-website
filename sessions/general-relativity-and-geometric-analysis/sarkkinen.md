@@ -1,5 +1,5 @@
 ---
-layout: session_speaker
+layout: Sarkkinen
 full_name: Miika Sarkkinen
-title:
+title: 
 ---

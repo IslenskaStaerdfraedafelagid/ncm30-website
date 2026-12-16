@@ -1,5 +1,5 @@
 ---
-layout: session_speaker
+layout: Ringstrom
 full_name: Hans Ringström
-title:
+title: 
 ---

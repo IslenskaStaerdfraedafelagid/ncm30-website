@@ -1,5 +1,5 @@
 ---
-layout: session_speaker
+layout: Ilmavirta
 full_name: Joonas Ilmavirta
-title:
+title: 
 ---
