@@ -41,7 +41,7 @@ Early-career and established mathematicians will present diverse research in par
 
 ### With support from
 
-![MA]({{ '/assets/images/ems.png' | relative_url }}){: width="250" margin: 10px 20px 10px 0; max-width: 100%; height: auto; display: block;" }
+[![EMS]({{ '/assets/images/ems.png' | relative_url }}){: width="250" }](https://euromathsoc.org/)
 
 ## Contact
 
