@@ -29,19 +29,19 @@ Early-career and established mathematicians will present diverse research in par
 
 ### In collaboration with
 
-![MA]({{ '/assets/images/isf.png' | relative_url }}){: width="250" margin: 10px 20px 10px 0; max-width: 100%; height: auto; display: block;" }
+![MA]({{ '/assets/images/isf.png' | relative_url }}){: width="250" margin: 10px 20px 10px 0; max-width: 100%; height: auto; display: block;" }(<https://stae.is){:target="_blank>" rel="noopener"}
 
-![MA]({{ '/assets/images/dmf.png' | relative_url }}){: width="250" margin: 10px 20px 10px 0; max-width: 100%; height: auto; display: block;" }
+![MA]({{ '/assets/images/dmf.png' | relative_url }}){: width="250" margin: 10px 20px 10px 0; max-width: 100%; height: auto; display: block;" }(<https://mathematics.dk/){:target="_blank>" rel="noopener"}
 
-![MA]({{ '/assets/images/fmf.png' | relative_url }}){: width="250" margin: 10px 20px 10px 0; max-width: 100%; height: auto; display: block;" }
+![MA]({{ '/assets/images/fmf.png' | relative_url }}){: width="250" margin: 10px 20px 10px 0; max-width: 100%; height: auto; display: block;" }(<https://matemaattinenyhdistys.fi/){:target="_blank>" rel="noopener"}
 
-![MA]({{ '/assets/images/nmf.png' | relative_url }}){: width="250" margin: 10px 20px 10px 0; max-width: 100%; height: auto; display: block;" }
+![MA]({{ '/assets/images/nmf.png' | relative_url }}){: width="250" margin: 10px 20px 10px 0; max-width: 100%; height: auto; display: block;" }(<https://web.matematikkforeningen.no/){:target="_blank>" rel="noopener"}
 
-![MA]({{ '/assets/images/smf.png' | relative_url }}){: width="250" margin: 10px 20px 10px 0; max-width: 100%; height: auto; display: block;" }
+![MA]({{ '/assets/images/smf.png' | relative_url }}){: width="250" margin: 10px 20px 10px 0; max-width: 100%; height: auto; display: block;" }(<https://www.swe-math-soc.se/){:target="_blank>" rel="noopener"}
 
 ### With support from
 
-[![EMS]({{ '/assets/images/ems.png' | relative_url }}){: width="250" }](https://euromathsoc.org/)
+[![EMS]({{ '/assets/images/ems.png' | relative_url }}){: width="250" }](https://euromathsoc.org/){:target="\_blank" rel="noopener"}
 
 ## Contact
 
